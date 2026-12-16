@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-16T02:53:03.087Z",
+  "updated_at": "2026-12-16T17:52:45.743Z",
   "currency": "GBP",
   "unit": "troy_ounce",
   "metals": {
     "gold": {
-      "price_gbp_oz": 2872.29,
-      "change_percent": -0.2077636913840612
+      "price_gbp_oz": 2845.69,
+      "change_percent": -0.9260903321043457
     },
     "silver": {
-      "price_gbp_oz": 32.9975,
-      "change_percent": -0.17093241362618675
+      "price_gbp_oz": 32.7615,
+      "change_percent": -0.715205697401331
     },
     "platinum": {
-      "price_gbp_oz": 1002.64,
-      "change_percent": -0.13545816733067864
+      "price_gbp_oz": 993.8,
+      "change_percent": -0.881672384903857
     }
   }
 }
